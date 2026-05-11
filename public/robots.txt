@@ -1,0 +1,7 @@
+User-agent: *
+Disallow:
+
+Sitemap: http://localhost/sitemap.xml
+
+User-agent: *
+Disallow:
